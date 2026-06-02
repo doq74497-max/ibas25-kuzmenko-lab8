@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "password": "admin",
+    "email": "admin@example.com"
+  },
+  "kuzmenko": {
+    "password": "12345",
+    "email": "kuzmenko.es@mail.ru"
+  },
+  "guest": {
+    "password": "guest",
+    "email": "guest@example.com"
+  }
+}

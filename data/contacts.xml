@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<root>
+  <datacount>1</datacount>
+  <data>
+    <header>Контакты</header>
+    <description>Контактная информация</description>
+    <date></date>
+    <text>
+      [p][bl]Студент: Кузьменко Егор Сергеевич[/p]
+      [p][bl]Группа: ИБАС-25[/p]
+      [p][bl]Учебное заведение: ДонГТУ[/p]
+      [p][bl]E-mail: [url=mailto:kuzmenko.es@mail.ru]kuzmenko.es@mail.ru[/url][/p]
+      [p][bl]Телефон: +7 (918) 842-17-35[/p]
+    </text>
+  </data>
+</root>
